@@ -11,6 +11,6 @@
     "import": "gitpress import"
   },
   "dependencies": {
-    "nuxt-gitpress": "file:vendor/nuxt-gitpress-setup-3.tgz"
+    "nuxt-gitpress": "file:vendor/nuxt-gitpress-setup-4.tgz"
   }
 }
