@@ -1,0 +1,16 @@
+{
+  "name": "my-blog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "gitpress dev --admin",
+    "dev:public": "gitpress dev",
+    "build": "gitpress build --one-project",
+    "build:admin": "gitpress build --admin",
+    "typecheck": "gitpress typecheck --admin",
+    "import": "gitpress import"
+  },
+  "dependencies": {
+    "nuxt-gitpress": "file:vendor/nuxt-gitpress-setup.tgz"
+  }
+}

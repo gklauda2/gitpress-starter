@@ -1,0 +1,12 @@
+title: My Blog
+url: ''
+tagline: A new blog
+icon: /images/icon.svg
+postsPerPage: 10
+menu:
+  - label: Home
+    to: /
+  - label: About
+    to: /about
+channels: []
+footer: My Blog

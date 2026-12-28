@@ -1,0 +1,4 @@
+# Which category belongs to which, in the order they are shown.
+# The administration writes this file (Categories).
+categories:
+  - name: General
