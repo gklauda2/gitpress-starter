@@ -11,6 +11,6 @@
     "import": "gitpress import"
   },
   "dependencies": {
-    "nuxt-gitpress": "^0.11.2"
+    "nuxt-gitpress": "^0.11.3"
   }
 }
